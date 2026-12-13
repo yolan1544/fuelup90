@@ -1,6 +1,6 @@
 # FuelUp 90
 
-A free calorie, macro and workout tracker built around a 90-day goal. No ads, no account, and your log stays on your own device.
+A free calorie, macro and workout tracker. No ads, no account, and your log stays on your own device.
 
 ## Get it
 
@@ -18,9 +18,11 @@ A free calorie, macro and workout tracker built around a 90-day goal. No ads, no
 
 - Log food by search, barcode or photo, with over 700 built-in foods and dishes from around the world
 - Save your usual meals and add them in one tap
-- Track workouts with over 400 exercises, including 58 kinds of cardio, and see an estimate of the calories you burned
-- Track water and weight, and set a goal weight
+- Track workouts with over 400 exercises, including 58 kinds of cardio with distance, repeat a past workout, and see an estimate of the calories you burned
+- Track water in litres, with a daily goal based on your weight and height
+- Track your weight and set a goal weight
 - Works out what your body really burns from your own food log and weigh-ins
+- Use it in English, Dutch, Bulgarian, Chinese, Hindi, Spanish, Arabic, French, Portuguese or Russian
 - Back up everything to a file and restore it on a new phone
 
 Photo results are AI estimates, so check them before you save. Photo logging, barcode lookup and searching shop products need the internet. Everything else works offline.
