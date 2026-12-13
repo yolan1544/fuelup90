@@ -29,6 +29,6 @@ Photo results are AI estimates, so check them before you save. Photo logging, ba
 
 Your data is only on your device. Use Profile → Back up my data now and then, because nobody can recover it for you.
 
-FuelUp 90 is for adults aged 18 and over. It gives general estimates and is not medical advice. Product data comes from [Open Food Facts](https://world.openfoodfacts.org). Read the [privacy policy](https://fuelup90.fuelup90-worker.workers.dev/privacy/).
+FuelUp 90 is for people aged 16 and over. It gives general estimates and is not medical advice. Product data comes from [Open Food Facts](https://world.openfoodfacts.org). Read the [privacy policy](https://fuelup90.fuelup90-worker.workers.dev/privacy/).
 
 Found a problem or have a question? [Open an issue](https://github.com/yolan1544/fuelup90/issues). Issues are public, so leave out personal details.
