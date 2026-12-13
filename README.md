@@ -18,7 +18,7 @@ A free calorie, macro and workout tracker built around a 90-day goal. No ads, no
 
 - Log food by search, barcode or photo, with over 700 built-in foods and dishes from around the world
 - Save your usual meals and add them in one tap
-- Track workouts with 379 exercises, sets, reps and a rest timer
+- Track workouts with over 400 exercises, including 58 kinds of cardio, and see an estimate of the calories you burned
 - Track water and weight, and set a goal weight
 - Works out what your body really burns from your own food log and weigh-ins
 - Back up everything to a file and restore it on a new phone
